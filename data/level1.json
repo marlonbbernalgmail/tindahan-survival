@@ -1,0 +1,35 @@
+{
+  "id": "level1",
+  "title": "Level 1: First Profit",
+  "startingCash": 500,
+  "startingTrust": 100,
+  "totalDays": 3,
+  "buyersPerDay": 5,
+  "profitGoal": 50,
+  "days": [
+    {
+      "day": 1,
+      "mode": "tutorial",
+      "tutorialHint": "Buy a few of each product. Customers may need them.",
+      "extraSaleChance": 0.0,
+      "missChance": 0.0,
+      "badge": "First Sale"
+    },
+    {
+      "day": 2,
+      "mode": "semi_guided",
+      "tutorialHint": "Mang Tony has cheaper noodles today.",
+      "extraSaleChance": 0.25,
+      "missChance": 0.15,
+      "badge": "Smart Buyer"
+    },
+    {
+      "day": 3,
+      "mode": "free",
+      "tutorialHint": "Try to reach ₱50 total profit.",
+      "extraSaleChance": 0.20,
+      "missChance": 0.20,
+      "badge": "First Profit Achieved"
+    }
+  ]
+}

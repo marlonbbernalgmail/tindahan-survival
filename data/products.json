@@ -1,0 +1,31 @@
+{
+  "products": [
+    {
+      "id": "noodles",
+      "name": "Noodles",
+      "emoji": "🍜",
+      "color": "#E67E22",
+      "baseBuyPrice": 10,
+      "sellPrice": 14,
+      "profit": 4
+    },
+    {
+      "id": "coffee",
+      "name": "Coffee",
+      "emoji": "☕",
+      "color": "#6E4B2A",
+      "baseBuyPrice": 7,
+      "sellPrice": 10,
+      "profit": 3
+    },
+    {
+      "id": "snacks",
+      "name": "Snacks",
+      "emoji": "🍪",
+      "color": "#D7A86E",
+      "baseBuyPrice": 8,
+      "sellPrice": 12,
+      "profit": 4
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <rect width="128" height="128" rx="20" fill="#F4E6D3"/>
+  <rect x="16" y="40" width="96" height="72" rx="6" fill="#C8704A"/>
+  <rect x="16" y="40" width="96" height="14" fill="#8B3E2F"/>
+  <rect x="24" y="60" width="22" height="22" rx="3" fill="#FFFFFF"/>
+  <rect x="53" y="60" width="22" height="22" rx="3" fill="#FFFFFF"/>
+  <rect x="82" y="60" width="22" height="22" rx="3" fill="#FFFFFF"/>
+  <text x="64" y="36" font-family="Arial" font-size="18" font-weight="bold" fill="#2C1810" text-anchor="middle">TS</text>
+  <circle cx="64" cy="100" r="8" fill="#F1C40F" stroke="#B8860B" stroke-width="2"/>
+  <text x="64" y="105" font-family="Arial" font-size="10" font-weight="bold" fill="#8B6914" text-anchor="middle">₱</text>
+</svg>

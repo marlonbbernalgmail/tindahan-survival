@@ -1,0 +1,43 @@
+{
+  "suppliers": [
+    {
+      "id": "aling_nena",
+      "name": "Aling Nena",
+      "type": "balanced",
+      "description": "Balanced prices, reliable.",
+      "avatarEmoji": "👩",
+      "color": "#E6A4A4",
+      "stock": {
+        "noodles": { "price": 10, "available": 20 },
+        "coffee":  { "price": 7,  "available": 20 },
+        "snacks":  { "price": 8,  "available": 20 }
+      }
+    },
+    {
+      "id": "mang_tony",
+      "name": "Mang Tony",
+      "type": "cheap_limited",
+      "description": "Cheaper but limited stocks.",
+      "avatarEmoji": "🧔",
+      "color": "#A4C8E6",
+      "stock": {
+        "noodles": { "price": 9, "available": 8 },
+        "coffee":  { "price": 7, "available": 12 },
+        "snacks":  { "price": 8, "available": 4 }
+      }
+    },
+    {
+      "id": "kuya_jun",
+      "name": "Kuya Jun",
+      "type": "expensive_reliable",
+      "description": "Expensive but always in stock.",
+      "avatarEmoji": "🧑",
+      "color": "#C8E6A4",
+      "stock": {
+        "noodles": { "price": 11, "available": 30 },
+        "coffee":  { "price": 8,  "available": 30 },
+        "snacks":  { "price": 9,  "available": 30 }
+      }
+    }
+  ]
+}

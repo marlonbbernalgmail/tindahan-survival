@@ -1,0 +1,44 @@
+{
+  "buyers": [
+    {
+      "id": "student",
+      "name": "Student",
+      "preferredProducts": ["snacks"],
+      "dialogue": "Pabili po, snacks!",
+      "avatarEmoji": "🧑‍🎓",
+      "color": "#FAD79A"
+    },
+    {
+      "id": "driver",
+      "name": "Tricycle Driver",
+      "preferredProducts": ["coffee"],
+      "dialogue": "Kape nga po.",
+      "avatarEmoji": "🧑‍✈️",
+      "color": "#9ABEDF"
+    },
+    {
+      "id": "nanay",
+      "name": "Nanay",
+      "preferredProducts": ["noodles"],
+      "dialogue": "Pabili noodles.",
+      "avatarEmoji": "👩‍🦱",
+      "color": "#F2A6A6"
+    },
+    {
+      "id": "kid",
+      "name": "Kid",
+      "preferredProducts": ["snacks"],
+      "dialogue": "May snacks po?",
+      "avatarEmoji": "🧒",
+      "color": "#F9CA8B"
+    },
+    {
+      "id": "worker",
+      "name": "Construction Worker",
+      "preferredProducts": ["coffee", "noodles"],
+      "dialogue": "Pabili coffee.",
+      "avatarEmoji": "👷",
+      "color": "#D9A86E"
+    }
+  ]
+}
